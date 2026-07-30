@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-jua {
+    font-family: 'Jua', sans-serif;
+  }
+  .font-gaegu {
+    font-family: 'Gaegu', cursive;
+  }
+  .font-sans {
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+}
+
+/* Theme Palette Utilities & Custom Shadows */
+.bg-beach-canvas {
+  background-color: #E0F7FA;
+}
+.bg-beach-teal {
+  background-color: #006064;
+}
+.text-beach-teal {
+  color: #006064;
+}
+.text-beach-teal-dark {
+  color: #004D40;
+}
+.border-beach-cyan {
+  border-color: #76D7EA;
+}
+.border-beach-cyan-light {
+  border-color: #4DD0E1;
+}
+
+/* Pop Drop Shadows matching Professional Polish theme */
+.shadow-pop-teal {
+  box-shadow: 8px 8px 0px rgba(0, 96, 100, 0.12);
+}
+.shadow-pop-coral {
+  box-shadow: 8px 8px 0px rgba(229, 115, 115, 0.15);
+}
+.shadow-pop-orange {
+  box-shadow: 8px 8px 0px rgba(191, 54, 12, 0.08);
+}
+.shadow-btn-red {
+  box-shadow: 0 4px 0 #D32F2F;
+}
+.shadow-btn-coral {
+  box-shadow: 0 4px 0 #E57373;
+}
+.shadow-btn-cyan {
+  box-shadow: 0 4px 0 #4DD0E1;
+}
+
+/* 3D Pop Button Styles */
+.btn-pop-coral {
+  background-color: #FF8A80;
+  color: #FFFFFF;
+  border-bottom: 4px solid #E57373;
+  transition: all 0.15s ease-in-out;
+}
+.btn-pop-coral:hover {
+  background-color: #FF7364;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px -2px rgba(229, 115, 115, 0.3);
+}
+.btn-pop-coral:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+.btn-pop-emerald {
+  background-color: #26A69A;
+  color: #FFFFFF;
+  border-bottom: 4px solid #00695C;
+  transition: all 0.15s ease-in-out;
+}
+.btn-pop-emerald:hover {
+  background-color: #00897B;
+  transform: translateY(-2px);
+}
+.btn-pop-emerald:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+.btn-pop-aqua {
+  background-color: #B2EBF2;
+  color: #006064;
+  border-bottom: 4px solid #4DD0E1;
+  font-weight: 700;
+  transition: all 0.15s ease-in-out;
+}
+.btn-pop-aqua:hover {
+  background-color: #80DEEA;
+  transform: translateY(-2px);
+}
+.btn-pop-aqua:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+.btn-pop-yellow {
+  background-color: #FFD54F;
+  color: #5D4037;
+  border-bottom: 4px solid #FBC02D;
+  font-weight: 700;
+  transition: all 0.15s ease-in-out;
+}
+.btn-pop-yellow:hover {
+  background-color: #FFCA28;
+  transform: translateY(-2px);
+}
+.btn-pop-yellow:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px;
+}
+
+/* Beach Wave Animation Keyframes */
+@keyframes waveSlow {
+  0% { transform: translateX(0) translateZ(0) scaleY(1); }
+  50% { transform: translateX(-25%) translateZ(0) scaleY(0.85); }
+  100% { transform: translateX(-50%) translateZ(0) scaleY(1); }
+}
+
+@keyframes floatSoft {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 0.85; transform: scale(1.08); }
+}
+
+.animate-wave-slow {
+  animation: waveSlow 14s infinite linear;
+}
+
+.animate-float-soft {
+  animation: floatSoft 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E0F7FA;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb {
+  background: #4DD0E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #006064;
+}
+
+

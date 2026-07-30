@@ -1,0 +1,6 @@
+{
+  "name": "AI 윤리 해변 MBTI 시뮬레이터",
+  "description": "여름 해변 테마의 AI 윤리 MBTI 시뮬레이터 및 딜레마 진단 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
